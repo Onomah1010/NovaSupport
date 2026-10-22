@@ -2,11 +2,13 @@
   "name": "novasupport-frontend",
   "version": "0.1.0",
   "private": true,
-  "engines": { "node": ">=22.0.0" },
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "test": "vitest run",
     "test:e2e": "playwright test"
@@ -19,7 +21,7 @@
     "@testing-library/dom": "^10.4.2",
     "clsx": "^2.1.1",
     "focus-trap-react": "^10.3.1",
-    "framer-motion": "^12.38.0",
+    "framer-motion": "^12.43.0",
     "lucide-react": "^1.7.0",
     "next": "14.2.35",
     "qrcode.react": "^4.2.0",
