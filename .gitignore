@@ -1,6 +1,4 @@
 .DS_Store
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -14,7 +12,6 @@ coverage/
 *.log
 *.tsbuildinfo
 .idea/
-.vscode/
 target/
 Cargo.lock
 !contract/Cargo.lock
@@ -62,3 +59,4 @@ notes_*.md
 # GitHub Issue Automation Scripts
 scripts/
 ISSUE_AUTOMATION_SETUP.md
+config.bat
